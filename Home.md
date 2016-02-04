@@ -3,7 +3,7 @@ Welcome to the HiredCodilityExam wiki!
 
 ![](https://github.com/markshepherdc/HiredCodilityExam/blob/master/Solution1.png)
 
-'''java
+```java
 	//Function checks if a given input is a perfect square
 	public static boolean isPerfectSquare(long i) {
 		long currsqrt = (long) Math.sqrt(i * 1.0);
@@ -29,12 +29,12 @@ Welcome to the HiredCodilityExam wiki!
 	}
 
 
-'''java
+```java
 
 ![](https://github.com/markshepherdc/HiredCodilityExam/blob/master/Solution2.png)
 
 
-'''java
+```java
 	public static int solution2(String S) {
 		int curCount = 0;
 		int highestCount = 0;
@@ -60,4 +60,4 @@ Welcome to the HiredCodilityExam wiki!
 		return highestCount;
 	}
 
-'''java
+```java
