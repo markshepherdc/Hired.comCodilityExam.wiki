@@ -3,6 +3,8 @@ Welcome to the HiredCodilityExam wiki!
 
 ![](https://github.com/markshepherdc/HiredCodilityExam/blob/master/Solution1.png)
 
+![](https://github.com/markshepherdc/Hired.comCodilityExam/blob/master/Solution2.png)
+
 ```java
 	//Function checks if a given input is a perfect square
 	public static boolean isPerfectSquare(long i) {
@@ -31,7 +33,7 @@ Welcome to the HiredCodilityExam wiki!
 
 ```java
 
-![](https://github.com/markshepherdc/Hired.comCodilityExam/blob/master/Solution2.png)
+
 
 
 ```java
